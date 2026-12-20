@@ -1,0 +1,1 @@
+Prototype Android project. It only demonstrates a floating overlay panel. It does NOT capture the game, detect cars/lanes, predict traffic, or provide winning signals. To build an APK, open this project in Android Studio or a compatible Gradle Android build environment, sync Gradle, then Build > Build APK(s). This source ZIP is not an APK.
